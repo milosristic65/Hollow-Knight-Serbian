@@ -15,7 +15,7 @@ namespace HollowKnightSerbian
 
         public override string GetVersion()
         {
-            return "1.0.0";
+            return "0.9.1";
         }
 
         public override void Initialize()
