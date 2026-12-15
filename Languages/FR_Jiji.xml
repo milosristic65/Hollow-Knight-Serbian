@@ -1,0 +1,36 @@
+<entries>
+<entry name="NO_EGGS_REPEAT">Hrana koju volim... meka je i okrugla i divno prsne u ustima. A miris koji ispušta... Uzbudim se čim pomislim na njega. Uistinu najraskošnija hrana na svetu. </entry>
+<entry name="GREET">Ah, zdravo opet. Kako ide? Da li si došao jer se kaješ? Daj da zavirim u tebe...</entry>
+<entry name="MEET1">Dobro došao, mali uljezu. Već neko vreme čvrsto spavam ovde...Neko, vreme?&lt;page&gt;Ah. Da. Da. Pa, sad si me probudio. Nema veze, pretpostavljam. Možda ti čak mogu i pomoći.</entry>
+<entry name="RITUAL_BEGIN">Mmmm... Silno ću uživati u ovom zalogaju. A sad, kao što sam obećala, započećemo ritual.</entry>
+<entry name="WATERWAYS">Da, vidim kajanje koje si ostavio za sobom. Tamna mrlja okružena cevima i tekućom vodom. Ali ne može se tek tako oprati...</entry>
+<entry name="SHADE_OFFER">Mogu da ti vratim tvoja kajanja, ako podeliš sa mnom svoju ukusnu hranu.</entry>
+<entry name="RITUAL_REPEAT">Zbogom. Misliću na tebe dok budem uživala u svom obroku.</entry>
+<entry name="SHAMAN_TEMPLE">Da, vidim kajanje koje si ostavio za sobom. Tamna mrlja u predačkom nasipu - mestu neobičnih obreda...</entry>
+<entry name="CLIFFS">Da, vidim kajanje koje si ostavio za sobom. Tamna mrlja visoko iznad nas, okružena zavijajućim vetrovima.</entry>
+<entry name="MEET2">Ja sam Điđi, i ako si uspeo da pronađeš put do moje odaje, to znači da ti treba moja pomoć.&lt;page&gt;Vidiš, ponekad u svetu ostavimo svoja kajanja nalik crnim mrljama za sobom.&lt;page&gt;Ako se s tim kajanjima ne suočimo, nada počinje da nas napušta.&lt;page&gt;Da li i ti imaš kajanja, mališa? Daj da zavirim u tebe...</entry>
+<entry name="DREAM">Koliko sam dugo spavala...? Ova zemlja je sada mnogo mračnija, prepuna mrlja od kajanja.&lt;page&gt;Čak je i vazduh tmurniji. Ako ponovo zaspim, da li će se tama prikrasti i progutati me celu?</entry>
+<entry name="ABYSS">Da, vidim kajanje koje si ostavio za sobom, ali veoma slabo... Tamna mrlja duboko ispod nas, okružena tamom. Gotovo kao da se stapa s njom...</entry>
+<entry name="CROSSROADS">Da, vidim kajanje koje si ostavio za sobom. Tamna mrlja tik ispod nas, izgubljena među krivudavim putevima i prolazima kraljevstva.</entry>
+<entry name="SHADE_OFFER_INTRO">Kao uslugu, mogu da ti vratim tvoja kajanja, kako bi mogao s njima da se suočiš. Želiš to, zar ne?&lt;page&gt;Ah, ali veoma sam gladna. Možda bi bio voljan da se odrekneš malo svoje hrane? Kad spavaš koliko sam i ja, apetit ti se drastično poveća.</entry>
+<entry name="HIVE">Da, vidim kajanje koje si ostavio za sobom. Tamna mrlja okružena zlatnim svetlom, u košnici daleko odavde.</entry>
+<entry name="DECLINE">Oh? Ako ne želiš da se suočiš sa svojim kajanjima, ne mogu da ti pomognem.</entry>
+<entry name="RITUAL_COMPLETED">Ah, izgleda da si se sa svojim kajanjem pomirio na vrlo neobičan, i, usuđujem se reći, brutalan način. Bilo je zadovoljstvo videti to. Zbogom sada. Misliću na tebe dok budem uživala u svom obroku.</entry>
+<entry name="WASTES">Da, vidim kajanje koje si ostavio za sobom. Tamna mrlja skrivena među čudnim gljivama i ključalim jezerima.</entry>
+<entry name="NOSHADE">Ah, čini se da nemaš nikakvih kajanja. Blago tebi. Ne trebaju ti usluge nekoga poput mene.</entry>
+<entry name="CITY">Da, vidim kajanje koje si ostavio za sobom. Tamna mrlja u srcu kraljevske prestonice. Ni kiša je ne može oprati.</entry>
+<entry name="SHADE_CHARM">Ooohhhh. Moji gospodari bili bi impresionirani...&lt;page&gt;Retko je da se neko tako u potpunosti suoči sa svojim kajanjem, ali ti si uspeo.&lt;page&gt;Kroz kakvu tamu treba proći da bi se takva stvar postigla?</entry>
+<entry name="QUEENS_STATION">Da, vidim kajanje koje si ostavio za sobom. Tamna mrlja sedi sama u Kraljičinoj Stanici.</entry>
+<entry name="MINES">Da, vidim kajanje koje si ostavio za sobom. Tamna mrlja skoro prikrivena sjajem blistavih kristala.</entry>
+<entry name="KINGS_PASS">Da, vidim kajanje koje si ostavio za sobom. Tamna mrlja u blizini, tačno na ulazu u ovo kraljevstvo.</entry>
+<entry name="COLOSSEUM">Da, vidim kajanje koje si ostavio za sobom. Tamna mrlja okružena ratnicima i budalama.</entry>
+<entry name="NOSHADE_REPEAT">Izgleda da si bez kajanja. Ne trebaju ti usluge nekoga poput mene. Zbogom.</entry>
+<entry name="NO_EGGS">Hmm, ali nemaš hrane sa sobom. Bar ništa što mene zanima. Ne mogu da radim na prazan stomak, zato se vrati kad pronađeš nešto zaista ukusno... nešto hranljivo.</entry>
+<entry name="LOST_SHADE">Da, vidim kajanje koje si ostavio za sobom. Tamna mrlja sakrivena u tami ispod nas.</entry>
+<entry name="DEEPNEST">Da, vidim kajanje koje si ostavio za sobom. Tamna mrlja, jedva vidljiva u tunelima gnezda duboko ispod ovog kraljevstva.</entry>
+<entry name="GREEN_PATH">Da, vidim kajanje koje si ostavio za sobom. Tamna mrlja u bujnoj, zelenoj zemlji.</entry>
+<entry name="OUTSKIRTS">Da, vidim kajanje koje si ostavio za sobom. Tamna mrlja daleko, na samoj ivici sveta.</entry>
+<entry name="RESTING_GROUNDS">Da, vidim kajanje koje si ostavio za sobom. Tamna mrlja na svetom mestu počinka.</entry>
+<entry name="FOG_CANYON">Da, vidim kajanje koje si ostavio za sobom. Tamna mrlja izgubljena u magli čudnog područja.</entry>
+<entry name="ROYAL_GARDENS">Da, vidim kajanje koje si ostavio za sobom. Tamna mrlja koja narušava lepotu jednog vrta.</entry>
+</entries>

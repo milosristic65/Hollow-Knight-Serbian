@@ -1,0 +1,20 @@
+<entries>
+<entry name="BANKER_CANCEL">Predomislio si se? Pa, vrati se kad god želiš.</entry>
+<entry name="BANKER_FAREWELL">Onda doviđenja. Čuvaj se.</entry>
+<entry name="BANKER_DREAM_SPA">...Ohh ne... Pusti me na miru, jezivo malo stvorenje...</entry>
+<entry name="BANKER_DEPOSIT">Bravo, dušice! Čuvaću tvoj Geo na sigurnom. </entry>
+<entry name="BANKER_BALANCE_ZERO">N-Ništa nije ostalo...A-Ahhh, pretpostavljam da bi, ahh, sada mogao da pođeš svojim putem?&lt;page&gt;D-D-Da, mislim da bi to bilo n-najbolje...</entry>
+<entry name="BANKER_GREET">Zdravo, dušice! Treba ti neka bankarska usluga?</entry>
+<entry name="BANKER_REMEET">Ipak si odlučio da otvoriš račun? Osećaj kad izgubiš sav Geo je užasan.&lt;page&gt;Bićeš mnogo samopouzdaniji u ovom velikom, opasnom svetu, znajući da je siguran kod mene.</entry>
+<entry name="BANKER_ACCT_OPEN">Pametan si ti. Sledeći put kad te neka strašna zver nadvlada, biće ti drago da znaš da je tvoj Geo siguran u mom oklo- khm...mom trezoru.&lt;page&gt;U redu, pređimo sad na bankarska posla.</entry>
+<entry name="BANKER_SPA_GREET">Šta? Oh... ti- ti si se vratio. Samo sam mislila da je, kad si otišao, to poslednji put da ću te... ahh... videti.&lt;page&gt;U pitanju je... ahh... tvoj Geo problem. Trebalo bi da znaš, i ja sam bila pod velikim stresom. Tolikim stresom da sam... napustila bankarstvo do daljnjeg.</entry>
+<entry name="BANKER_ACCT_DECLINE_AGAIN">Još uvek nisi zainteresovan? Suviše si neodlučan. Kad praviš hrabre odluke treba i da ih ispratiš - to je trik da stekneš više Gea. </entry>
+<entry name="BANKER_MEET">Zdravo dušice. Samo što nisam zatvorila, kad ono - ti se pojavio. Pružam bankarske usluge, ako si zainteresovan.&lt;page&gt;Osećaj kad izgubiš Geo je užasan, a za to su veće šanse ako ga čuvaš sam.&lt;page&gt;Moj trezor je sigurniji. Za sve godine koje sam provela kao bankar, nisam izgubila nijedan Geo!&lt;page&gt;Da li možda želiš da otvoriš račun?</entry>
+<entry name="BANKER_SPA_MEET">Oh...A-Ah, zdravo opet, d-dušice. Nisam mislila da ću te videti o-ovde.&lt;page&gt;Želiš svoj Geo? P-Pa vidiš... on je... ahhhhh. Tužno je što ću ovo reći, ali... nestao je. U potpunosti potrošen.&lt;page&gt;Troškovi vođenja banke mogu biti veliki, pa sam morala da naplatim malo veću uslužnu taksu na tvoj račun.&lt;page&gt;Sve je totalno legitimno, naravno. Klasičan deo bankarskog ugovora...ah ha ha...ha.&lt;page&gt;Ali... ahh... hvala što si me posetio. A sad produži dalje, hoćeš li? Ako mi daš malo privatnosti, biću gotova uskoro. Onda ćeš imati spa samo za sebe.</entry>
+<entry name="BANKER_BALANCE_ZERO_REPEAT">...Mislim da ću o-o-odmoriti ovde nakratko. Da, tako bi bilo najbolje.</entry>
+<entry name="BANKER_ACCT_DECLINE">Razumem. Teško je odvojiti se od teško zarađenog Gea. Biću ovde ako se predomisliš.</entry>
+<entry name="BANKER_ACCT_NOTENOUGH">Oh, čekaj malo. Nažalost, nemaš dovoljno Gea da otvoriš račun. Kad skupiš 100 Gea, vrati se nazad.</entry>
+<entry name="BANKER_WITHDRAW">Hvala na podizanju novca. Nemoj potrošiti sve odjednom!</entry>
+<entry name="BANKER_SPA_REPEAT">...Nema lj-ljutiš, u redu?</entry>
+<entry name="BANKER_DREAM">...Kad ću opet posetiti onaj divan spa?... Tako lepo opušta moj oklop...</entry>
+</entries>

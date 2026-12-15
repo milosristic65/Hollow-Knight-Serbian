@@ -1,0 +1,30 @@
+<entries>
+<entry name="NAILSMITH_MEET_1">Da li mi donosiš još jednu iglu koju treba izoštriti? Spusti je dole i vrati se kasnije, ako i dalje budeš živ.</entry>
+<entry name="NAILSMITH_DECLINE">Dakle, nisi zainteresovan? Kako hoćeš.</entry>
+<entry name="ART_DREAM">....Toliko godina provedenih u samoći... Ovde je mnogo bolje...</entry>
+<entry name="MODELLING">Pravimo figure Viteza Kraljevstva. U njihovo vreme jedva sam im posvećivao pažnju, ali Šeo se dobro seća svakog.&lt;page&gt;Ovo je vrlo osvežavajuće. Ni nalik gruboj veštini kovačkog rada. Obožavam sitne detalje.</entry>
+<entry name="NAILSMITH_OFFER">Ako hoćeš, mogu da prekujem tvoju iglu. Tako će postati mnogo smrtonosnija.</entry>
+<entry name="NAILSMITH_COMPLETE_3">Eto ga, gotovo.&lt;page&gt;Preoblikovao sam iglu u spiralni oblik. Bilo je vrlo zeznuto, ali primetićeš da je jača nego ikad.&lt;page&gt;Hajde sada, proseci svoj put napred.</entry>
+<entry name="NAILSMITH_GREET">Hmm? Oh, vratio si se.</entry>
+<entry name="NAILSMITH_COMPLETE_1">Eto ga, gotovo.&lt;page&gt;Naoštrio sam ivicu igle. Primetićeš da je mnogo snažnija nego ranije.&lt;page&gt;Izađi napolje i testiraj njenu snagu na neprijateljima.</entry>
+<entry name="PAINTED_REPEAT">U svoj ovoj tami Halovnesta, ko bi pomislio da ću sresti ovako inspirativnu dušu.</entry>
+<entry name="NAILSMITH_COMPLETE_4">Gotovo je.&lt;page&gt;Tvoja igla je mnogo snažnija nego pre. Najsnažnija što može biti.&lt;page&gt;Samo sam u tvom oružju video takav potencijal. Najzad pred sobom vidim veličanstvo Čiste Igle. &lt;page&gt;Ko bi rekao da će ovaj trenutak doći tako brzo...&lt;page&gt;...Ja... Moram da izađem napolje...</entry>
+<entry name="NAILSMITH_COMPLETE_2">Eto ga, gotovo.&lt;page&gt;Dodao sam kanal u tvoju iglu. Sad bi trebalo da seče mnogo efikasnije. Primetićeš da je snažnija nego ranije.&lt;page&gt;Izađi napolje i testiraj njenu snagu na neprijateljima.</entry>
+<entry name="NAILSMITH_REGREET">Hmm? I dalje si tu. Treba li ti još nešto?</entry>
+<entry name="NAILSMITH_ACCEPT">Ako tako želiš, bacam se na posao.</entry>
+<entry name="NAILSMITH_KILL_REPEAT">Ne oklevaj. Preklinjem te. Poseci me! Želim da osetim tu savršenu oštricu.</entry>
+<entry name="ART_MEET">Hmm? Oh, zdravo putniče. Kako čudno što se ponovo srećemo u svetu ovoliko prostranom.&lt;page&gt;Moram da ti se zahvalim što me nisi ubio kad sam te zamolio. U početku sam bio ljut, ali imao sam vremena da razmislim i ubrzo sam uvideo mudrost tvoje odluke.&lt;page&gt;Svet nije sačinjen samo od metala i oružja. Počeo sam da istražujem i ubrzo stigao ovde.&lt;page&gt;Šeo je majstor mnogih umetnosti, i obećao je da će me naučiti onome što može. Mislim da ću ovde biti prilično srećan.</entry>
+<entry name="NAILSMITH_SIGN">Neiskorišćeno</entry>
+<entry name="MODELLING_REPEAT">Ovo je divno. Nikad ne bih pomislio da su moje kandže sposobne za ovako veštu izradu.</entry>
+<entry name="NAILSMITH_NEED_ORE1">Ako mi doneseš komad Blede Rude, moći ću da učinim tvoju iglu snažnijom.</entry>
+<entry name="NAILSMITH_NEED_ORE3">Ako mi doneseš tri komada Blede Rude, moći ću da učinim tvoju iglu snažnijom.</entry>
+<entry name="NAILSMITH_NEED_ORE2">Ako mi doneseš dva komada Blede Rude, moći ću da učinim tvoju iglu snažnijom.</entry>
+<entry name="NAILSMITH_KILL">Sad kad je Čista Igla iskovana, moj životni rad je završen. Jedina želja koja mi je ostala jeste da vidim i osetim njenu savršenu oštricu!&lt;page&gt;Preklinjem te, poseci me. Želim da mi to bude poslednji trenutak u životu.&lt;page&gt;Posle toliko vremena i truda... nisam li to zaslužio?</entry>
+<entry name="NAILSMITH_NOT_ENOUGH_GEO">Ah, nemaš dovoljno Gea? Dođi ponovo kad budeš imao.</entry>
+<entry name="NAILSMITH_MEET_3">Tražiš Iglokovača? E pa, pronašao si ga. Ne volim puno da pričam, ali ako ti treba kovanje igle, došao si na pravo mesto.&lt;page&gt;Tvoja je, koliko vidim, u prilično jadnom stanju. Očigledno je nisam ja pravio. Ipak, uz dovoljno veštine i truda sve se može doraditi, čak i ta slomljena oštrica.</entry>
+<entry name="NAILSMITH_OFFER_ORE">Vidim da imaš Bledu Rudu. To je redak i izvrstan metal. Daj mi nju i nešto Gea za moj trud, i načiniću ti iglu snažnijom.</entry>
+<entry name="PAINTED">Nažalost, ne mogu dugo da pričam. Ako se pomerim previše, Šeovo remek-delo biće uništeno, a ne želim da ga rastužim.&lt;page&gt;Iako može delovati zastrašujuće, zapravo je prilično nežan.</entry>
+<entry name="NAILSMITH_DREAM_CLIFF">Moj životni rad je završen... Šta još preostaje...?</entry>
+<entry name="NAILSMITH_MEET_2">Hmm?&lt;page&gt;Oh. Mislio sam da si neko drugi.</entry>
+<entry name="NAILSMITH_DREAM_INTERIOR">...Iskovati savršenu Iglu...</entry>
+</entries>

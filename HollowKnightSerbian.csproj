@@ -1,0 +1,61 @@
+
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <AssemblyName>HollowKnightSerbian</AssemblyName>
+    <RootNamespace>MySerbianTranslation</RootNamespace>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="Assembly-CSharp">
+      <HintPath>C:\Users\rmilo\Desktop\api\OutputFinal\Assembly-CSharp.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>C:\Program Files (x86)\Steam\steamapps\common\Hollow Knight\hollow_knight_Data\Managed\UnityEngine.CoreModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+
+    <Reference Include="UnityEngine.UI">
+      <HintPath>C:\Program Files (x86)\Steam\steamapps\common\Hollow Knight\hollow_knight_Data\Managed\UnityEngine.UI.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+
+    <Reference Include="UnityEngine.UIModule">
+      <HintPath>C:\Program Files (x86)\Steam\steamapps\common\Hollow Knight\hollow_knight_Data\Managed\UnityEngine.UIModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+
+<Reference Include="MMHOOK_Assembly-CSharp">
+    <HintPath>C:\Users\rmilo\Desktop\api\OutputFinal\MMHOOK_Assembly-CSharp.dll</HintPath>
+    <Private>false</Private>
+</Reference>
+
+<Reference Include="MonoMod.RuntimeDetour">
+    <HintPath>C:\Users\rmilo\Desktop\api\OutputFinal\MonoMod.RuntimeDetour.dll</HintPath>
+    <Private>false</Private>
+</Reference>
+
+    <Reference Include="UnityEngine.TextRenderingModule">
+      <HintPath>C:\Program Files (x86)\Steam\steamapps\common\Hollow Knight\hollow_knight_Data\Managed\UnityEngine.TextRenderingModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+
+    <Reference Include="TeamCherry.Localization">
+      <HintPath>C:\Program Files (x86)\Steam\steamapps\common\Hollow Knight\hollow_knight_Data\Managed\TeamCherry.Localization.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+
+    <Reference Include="System.IO.Compression" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Languages/*.xml" />
+    <EmbeddedResource Include="Payload/*.gz" />
+  </ItemGroup>
+
+</Project>
