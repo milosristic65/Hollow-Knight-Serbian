@@ -1,5 +1,15 @@
-
+﻿
 <Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Optional machine-specific overrides (git-ignored). Example local.props:
+       <Project>
+         <PropertyGroup>
+           <HollowKnightDir>D:\SteamLibrary\steamapps\common\Hollow Knight</HollowKnightDir>
+           <ModdingApiDir>C:\dev\hk-modding-api\OutputFinal</ModdingApiDir>
+         </PropertyGroup>
+       </Project>
+  -->
+  <Import Project="local.props" Condition="Exists('local.props')" />
 
   <PropertyGroup>
     <TargetFramework>net472</TargetFramework>
@@ -7,46 +17,56 @@
     <AssemblyName>HollowKnightSerbian</AssemblyName>
     <RootNamespace>MySerbianTranslation</RootNamespace>
     <LangVersion>latest</LangVersion>
+
+    <!-- Hollow Knight install folder. Override with the HollowKnightDir environment
+         variable, -p:HollowKnightDir="...", or local.props. -->
+    <HollowKnightDir Condition="'$(HollowKnightDir)' == ''">C:\Program Files (x86)\Steam\steamapps\common\Hollow Knight</HollowKnightDir>
+    <ManagedDir>$(HollowKnightDir)\hollow_knight_Data\Managed</ManagedDir>
+
+    <!-- Folder containing the patched Assembly-CSharp.dll, MMHOOK_Assembly-CSharp.dll
+         and MonoMod.RuntimeDetour.dll. Defaults to the game's Managed folder for a
+         standard Modding API install; point it at your API build output otherwise. -->
+    <ModdingApiDir Condition="'$(ModdingApiDir)' == ''">$(ManagedDir)</ModdingApiDir>
   </PropertyGroup>
 
   <ItemGroup>
     <Reference Include="Assembly-CSharp">
-      <HintPath>C:\Users\rmilo\Desktop\api\OutputFinal\Assembly-CSharp.dll</HintPath>
+      <HintPath>$(ModdingApiDir)\Assembly-CSharp.dll</HintPath>
       <Private>false</Private>
     </Reference>
 
     <Reference Include="UnityEngine.CoreModule">
-      <HintPath>C:\Program Files (x86)\Steam\steamapps\common\Hollow Knight\hollow_knight_Data\Managed\UnityEngine.CoreModule.dll</HintPath>
+      <HintPath>$(ManagedDir)\UnityEngine.CoreModule.dll</HintPath>
       <Private>false</Private>
     </Reference>
 
     <Reference Include="UnityEngine.UI">
-      <HintPath>C:\Program Files (x86)\Steam\steamapps\common\Hollow Knight\hollow_knight_Data\Managed\UnityEngine.UI.dll</HintPath>
+      <HintPath>$(ManagedDir)\UnityEngine.UI.dll</HintPath>
       <Private>false</Private>
     </Reference>
 
     <Reference Include="UnityEngine.UIModule">
-      <HintPath>C:\Program Files (x86)\Steam\steamapps\common\Hollow Knight\hollow_knight_Data\Managed\UnityEngine.UIModule.dll</HintPath>
+      <HintPath>$(ManagedDir)\UnityEngine.UIModule.dll</HintPath>
       <Private>false</Private>
     </Reference>
 
-<Reference Include="MMHOOK_Assembly-CSharp">
-    <HintPath>C:\Users\rmilo\Desktop\api\OutputFinal\MMHOOK_Assembly-CSharp.dll</HintPath>
-    <Private>false</Private>
-</Reference>
+    <Reference Include="MMHOOK_Assembly-CSharp">
+        <HintPath>$(ModdingApiDir)\MMHOOK_Assembly-CSharp.dll</HintPath>
+        <Private>false</Private>
+    </Reference>
 
-<Reference Include="MonoMod.RuntimeDetour">
-    <HintPath>C:\Users\rmilo\Desktop\api\OutputFinal\MonoMod.RuntimeDetour.dll</HintPath>
-    <Private>false</Private>
-</Reference>
+    <Reference Include="MonoMod.RuntimeDetour">
+        <HintPath>$(ModdingApiDir)\MonoMod.RuntimeDetour.dll</HintPath>
+        <Private>false</Private>
+    </Reference>
 
     <Reference Include="UnityEngine.TextRenderingModule">
-      <HintPath>C:\Program Files (x86)\Steam\steamapps\common\Hollow Knight\hollow_knight_Data\Managed\UnityEngine.TextRenderingModule.dll</HintPath>
+      <HintPath>$(ManagedDir)\UnityEngine.TextRenderingModule.dll</HintPath>
       <Private>false</Private>
     </Reference>
 
     <Reference Include="TeamCherry.Localization">
-      <HintPath>C:\Program Files (x86)\Steam\steamapps\common\Hollow Knight\hollow_knight_Data\Managed\TeamCherry.Localization.dll</HintPath>
+      <HintPath>$(ManagedDir)\TeamCherry.Localization.dll</HintPath>
       <Private>false</Private>
     </Reference>
 
@@ -57,5 +77,12 @@
     <EmbeddedResource Include="Languages/*.xml" />
     <EmbeddedResource Include="Payload/*.gz" />
   </ItemGroup>
+
+  <Target Name="ValidateGameReferences" BeforeTargets="ResolveAssemblyReferences">
+    <Error Condition="!Exists('$(ManagedDir)\UnityEngine.CoreModule.dll')"
+           Text="Hollow Knight game files were not found in '$(ManagedDir)'. Set HollowKnightDir to your Hollow Knight install folder (environment variable, -p:HollowKnightDir=&quot;...&quot;, or local.props)." />
+    <Error Condition="!Exists('$(ModdingApiDir)\Assembly-CSharp.dll') Or !Exists('$(ModdingApiDir)\MMHOOK_Assembly-CSharp.dll') Or !Exists('$(ModdingApiDir)\MonoMod.RuntimeDetour.dll')"
+           Text="Hollow Knight Modding API files were not found in '$(ModdingApiDir)'. Install the Modding API into the game or set ModdingApiDir to your API output folder (environment variable, -p:ModdingApiDir=&quot;...&quot;, or local.props)." />
+  </Target>
 
 </Project>
