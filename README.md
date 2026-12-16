@@ -6,7 +6,10 @@ Replaces French language with Serbian.
 
 ## Dependency
 
-[HK Modding API](https://github.com/hk-modding/api)
+Choose one:
+
+[HK Modding API](https://github.com/hk-modding/api) (original)<br/>
+[HK Modding API - HideUI Fork](https://github.com/milosristic65/HK-ModdingAPI-HideUI)
 
 ## Contributors
 
