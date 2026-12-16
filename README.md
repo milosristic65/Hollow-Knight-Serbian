@@ -11,6 +11,10 @@ Choose one:
 [HK Modding API](https://github.com/hk-modding/api) (original)<br/>
 [HK Modding API - HideUI Fork](https://github.com/milosristic65/HK-ModdingAPI-HideUI)
 
+## Post Installation
+
+Choose "Sprski" in Game Settings -> Language.
+
 ## Contributors
 
 Translation: Nikola Dulić
