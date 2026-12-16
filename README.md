@@ -13,7 +13,7 @@ Choose one:
 
 ## Post Installation
 
-Choose "Sprski" in Game Settings -> Language.
+Choose "Srpski" in Game Settings -> Language.
 
 ## Contributors
 
