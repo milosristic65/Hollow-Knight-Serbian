@@ -1,54 +1,37 @@
-\# Hollow Knight Serbian
+# Hollow Knight Serbian
 
-
-
-Translation of \[Hollow Knight](https://store.steampowered.com/app/367520/Hollow\_Knight/) to Serbian language.
+Translation of [Hollow Knight](https://store.steampowered.com/app/367520/Hollow\_Knight/) to Serbian language.
 
 <br/>
 
 Replaces French language with Serbian.
 
+## Dependency
 
+[HK Modding API](https://github.com/hk-modding/api)
 
-\## Dependency
-
-
-
-\[HK Modding API](https://github.com/hk-modding/api)
-
-
-
-\## Contributors
-
-
+## Contributors
 
 Translation: Nikola Dulić
 
-
-
-\## Project layout
-
-
+## Project layout
 
 ```
-
 HollowKnightSerbian/
-
 ├── HollowKnightSerbian.csproj
-
 ├── Plugin.cs                      # Mod entry point: hooks language/TMP/title, starts runtime, adds TranslationCredit
-
 ├── SerbianContent.cs              # Runtime injection logic: sheets, TMP glyphs/atlas, title texture, legacy font, payload loading
-
 ├── SerbianRuntime.cs              # MonoBehaviour: refreshes localized text, re-scans legacy fonts and menu titles
-
 ├── Languages/                     # 36 Serbian language XML sheets
-
 ├── Payload/                       # 3 gzip payloads: perforated atlas, title DXT5, modified Perpetua TTF
-
 └── Properties/
-
-&#x20;   └── AssemblyInfo.cs  
+       └── AssemblyInfo.cs  
 
 ```
 
+## License
+
+Source code: MIT License
+
+Translation: Copyright © 2026 Nikola Dulić.
+All rights reserved.
