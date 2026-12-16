@@ -1,5 +1,4 @@
 ﻿using Modding;
-using On;
 using TeamCherry.Localization;
 using TMProOld;
 using UnityEngine;
@@ -9,13 +8,11 @@ namespace HollowKnightSerbian
 {
     public class Plugin : Mod
     {
-        public Plugin() : base("Hollow Knight Serbian")
-        {
-        }
+        public Plugin() : base("Hollow Knight Serbian") { }
 
         public override string GetVersion()
         {
-            return "0.9.1";
+            return "1.0.0";
         }
 
         public override void Initialize()
@@ -42,7 +39,6 @@ namespace HollowKnightSerbian
             if (Language.CurrentLanguage() == LanguageCode.FR)
             {
                 string value;
-
                 if (SerbianContent.TryGet(sheetTitle, key, out value))
                 {
                     return value;
@@ -78,7 +74,7 @@ namespace HollowKnightSerbian
             UnityEngine.SceneManagement.LoadSceneMode mode)
         {
             SerbianContent.PatchLoadedTitleTextures();
-            SerbianContent.PatchLegacyFonts();
+            SerbianContent.PatchPerpetuaFont();
         }
     }
 
@@ -88,16 +84,12 @@ namespace HollowKnightSerbian
 
         private void Update()
         {
-            if (created)
-                return;
+            if (created) return;
 
             UIManager ui = UnityEngine.Object.FindObjectOfType<UIManager>();
-
-            if (ui == null || ui.mainMenuScreen == null)
-                return;
+            if (ui == null || ui.mainMenuScreen == null) return;
 
             Transform parent = ui.mainMenuScreen.transform;
-
             if (parent.Find("TranslationCredit") != null)
             {
                 created = true;
@@ -105,9 +97,7 @@ namespace HollowKnightSerbian
             }
 
             Text source = parent.GetComponentInChildren<Text>(true);
-
-            if (source == null)
-                return;
+            if (source == null) return;
 
             CreateCredits(parent, source);
             created = true;
