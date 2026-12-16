@@ -1,9 +1,7 @@
 # Hollow Knight Serbian
 
 Translation of [Hollow Knight](https://store.steampowered.com/app/367520/Hollow\_Knight/) to Serbian language.
-
 <br/>
-
 Replaces French language with Serbian.
 
 ## Dependency
