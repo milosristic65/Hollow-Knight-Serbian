@@ -58,3 +58,6 @@ nunit-*.xml
 
 # Local machine paths
 local.props
+
+# Visual Studio local cache
+.vs/

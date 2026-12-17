@@ -65,6 +65,11 @@
       <Private>false</Private>
     </Reference>
 
+    <Reference Include="UnityEngine.AssetBundleModule">
+      <HintPath>$(ManagedDir)\UnityEngine.AssetBundleModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+
     <Reference Include="TeamCherry.Localization">
       <HintPath>$(ManagedDir)\TeamCherry.Localization.dll</HintPath>
       <Private>false</Private>

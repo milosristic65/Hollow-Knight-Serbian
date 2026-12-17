@@ -22,7 +22,7 @@ namespace HollowKnightSerbian
         private const string TITLE_TEXTURE_NAME = "sactx-0-2048x2048-DXT5|BC3-Title-d97c26d8";
         private const string ATLAS_PAYLOAD = "perpetua_atlas.alpha.gz";
         private const string TITLE_PAYLOAD = "title.dxt5.gz";
-        private const string FONT_PAYLOAD = "Perpetua.ttf.gz";
+        private const string FONT_PAYLOAD = "Perpetua.bundle.gz";
 
         // Glyph ids replaced in the vanilla Perpetua SDF fonts.
         private static readonly Dictionary<int, int> GlyphRemap = new Dictionary<int, int>
@@ -50,6 +50,7 @@ namespace HollowKnightSerbian
         private static readonly HashSet<int> PatchedTitleTextures = new HashSet<int>();
 
         private static Font _replacementFont;
+        private static AssetBundle _replacementFontBundle;
         private static bool _replacementFontFailed;
 
         public static Font ReplacementFont
@@ -468,6 +469,12 @@ namespace HollowKnightSerbian
                     if (font != null && font != replacement && IsVanillaPerpetua(font))
                     {
                         textMesh.font = replacement;
+
+                        Renderer textRenderer = textMesh.GetComponent<Renderer>();
+                        if (textRenderer != null && replacement.material != null)
+                        {
+                            textRenderer.sharedMaterial = replacement.material;
+                        }
                     }
                 }
             }
@@ -496,28 +503,42 @@ namespace HollowKnightSerbian
         {
             try
             {
+                // UGUI/TextMesh need a real serialized Unity font asset; a Font
+                // constructed from a TTF file path at runtime is only a TMP source
+                // in this Unity version and renders no glyphs for legacy Text.
                 byte[] data = LoadPayload(FONT_PAYLOAD);
+                AssetBundle bundle = AssetBundle.LoadFromMemory(data);
 
-                string directory = Path.Combine(Application.persistentDataPath, "HollowKnightSerbian");
-                Directory.CreateDirectory(directory);
-
-                string path = Path.Combine(directory, "Perpetua.ttf");
-                File.WriteAllBytes(path, data);
-
-                var font = new Font(path)
-                {
-                    name = "Perpetua"
-                };
-
-                if (font == null || !font.HasCharacter('\u0107'))
+                if (bundle == null)
                 {
                     _replacementFontFailed = true;
-                    Debug.LogError(TAG + "Could not create the Serbian Perpetua font (glyph check failed).");
+                    Debug.LogError(TAG + "Could not load the embedded Serbian Perpetua font bundle.");
                     return;
                 }
 
+                Font font = bundle.LoadAsset<Font>("serbian-perpetua");
+
+                if (font == null)
+                {
+                    Font[] fonts = bundle.LoadAllAssets<Font>();
+                    if (fonts != null && fonts.Length > 0)
+                    {
+                        font = fonts[0];
+                    }
+                }
+
+                if (font == null)
+                {
+                    bundle.Unload(true);
+                    _replacementFontFailed = true;
+                    Debug.LogError(TAG + "The Serbian Perpetua font bundle contains no Font asset.");
+                    return;
+                }
+
+                font.name = "Perpetua";
+                _replacementFontBundle = bundle;
                 _replacementFont = font;
-                Debug.Log(TAG + "Loaded Serbian Perpetua font from " + path + ".");
+                Debug.Log(TAG + "Loaded Serbian Perpetua font from embedded bundle.");
             }
             catch (Exception ex)
             {
