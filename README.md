@@ -11,6 +11,10 @@ Choose one:
 [HK Modding API](https://github.com/hk-modding/api) (original)<br/>
 [HK Modding API - HideUI Fork](https://github.com/milosristic65/HK-ModdingAPI-HideUI)
 
+## Required Game Version
+
+Hollow Knight v1.5.12620
+
 ## Post Installation
 
 Choose "Srpski" in Game Settings -> Language.
