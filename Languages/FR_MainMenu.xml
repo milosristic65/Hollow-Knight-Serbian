@@ -88,7 +88,7 @@
 <entry name="ACHIEVEMENTS_BASE_SET_TEXT">Postignuća u Šupljem Vitezu.</entry>
 <entry name="CTRL_NONE">Džojstik nije povezan</entry>
 <entry name="DESC_SHADERS">Smanji kako bi poboljšao performanse na slabijoj mašini.</entry>
-<entry name="TEXT_SKIP_PROMPT">Pritisni bilo koje dugme da preskošiš</entry>
+<entry name="TEXT_SKIP_PROMPT">Pritisni bilo koje dugme da preskočiš</entry>
 <entry name="PAUSE_MAIN">Vrati se u Meni</entry>
 <entry name="PROFILE_LOADING">Učitavanje...</entry>
 <entry name="PROFILE_NEW_GAME">Nova Igra</entry>
@@ -111,7 +111,7 @@
 <entry name="BUTTON_DOWN">Dole</entry>
 <entry name="SCREEN_OPTIONS">Postavke</entry>
 <entry name="MOH_MED">Srednje</entry>
-<entry name="NAV_RESET">Vrati na Početna Podeševanja</entry>
+<entry name="NAV_RESET">Vrati na Početna Podaševanja</entry>
 <entry name="MAIN_OPTIONS">Postavke</entry>
 <entry name="GAME_XINPUT">XInput</entry>
 <entry name="VIDEO_FRAME_CAP">Ograničenje FPS-a:</entry>

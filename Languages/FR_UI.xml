@@ -28,7 +28,7 @@
 <entry name="INV_DESC_DREAMNAIL_A">Omogućuje nosiocu da preseče veo između snova i jave. Može se koristiti da otkrije skrivene snove ili otvori prolaze.&lt;br&gt;&lt;br&gt;Sanjiva Igla može da skuplja Esenciju - ostatke želja i snova.</entry>
 <entry name="INV_NAME_NAIL3">Kanalisana Igla</entry>
 <entry name="MAP_NAME_RESTING_GROUNDS">Počivalište</entry>
-<entry name="INV_DESC_SPELL_QUAKE2">Udari o tlo koncetrisanom silom DUŠE i Senke. Ova sila može da uništi neprijatelje i polomi krhke strukture.&lt;br&gt;&lt;br&gt;Sila zahteva DUŠU kako bi bila iskorišćena. Udaraj neprijatelje da sakupiš DUŠU.</entry>
+<entry name="INV_DESC_SPELL_QUAKE2">Udari o tlo koncentrisanom silom DUŠE i Senke. Ova sila može da uništi neprijatelje i polomi krhke strukture.&lt;br&gt;&lt;br&gt;Sila zahteva DUŠU kako bi bila iskorišćena. Udaraj neprijatelje da sakupiš DUŠU.</entry>
 <entry name="CHARM_NAME_1">Sakupljajući Roj</entry>
 <entry name="SHOP_DESC_GLASS_GEO">Veoma, veoma poseban i vredan šarm! Želiš da pronađeš više Gea? Uzmi ovaj šarm i kreni u lov!&lt;br&gt;&lt;br&gt;Zatim donesi ovde sav Geo što pronađeš!</entry>
 <entry name="CHARM_DESC_1">Roj će pratiti nosioca i sakupljati sav Geo s poda.&lt;br&gt;&lt;br&gt;Korisno za one koji ne žele ništa da ostave iza, bez obzira koliko bilo beznačajno. </entry>
@@ -216,7 +216,7 @@
 <entry name="INV_DESC_TRAM_PASS">Doživotna karta za tramvaje koji povezuju delove Halovnesta. Inače su koštale ogromnu količinu Gea, a svaka kupovina zahtevala je odobrenje Kralja.</entry>
 <entry name="MAP_NAME_CROSSROADS">Zaboravljeno Raskršće</entry>
 <entry name="INV_NAME_SIMPLEKEY">Jednostavan Ključ</entry>
-<entry name="MAP_DESC_FUNGAL_WASTES">Mapa Gljivične Pustoši, područja ispod Zaboravljenog Raskršća, ipunjenog gljivama. Moj muž je doneo neke pečurke odatle i pokušao da ih skuva. Užasno je smrdelo!</entry>
+<entry name="MAP_DESC_FUNGAL_WASTES">Mapa Gljivične Pustoši, područja ispod Zaboravljenog Raskršća, ispunjenog gljivama. Moj muž je doneo neke pečurke odatle i pokušao da ih skuva. Užasno je smrdelo!</entry>
 <entry name="COMPLETED">Kompletirano</entry>
 <entry name="PIN_NAME_DREAMPLANT">Oznaka Šaputavog Korenja</entry>
 <entry name="INV_NAME_DREAMNAIL_B">Probuđena Sanjiva Igla</entry>
@@ -355,7 +355,7 @@
 <entry name="INV_DESC_SPELL_FIREBALL1">Dozovi duha koji leti napred i spaljuje neprijatelje na svom putu.&lt;br&gt;&lt;br&gt;Duh zahteva DUŠU da bi bio dozvan. Udaraj neprijatelje da sakupiš DUŠU.</entry>
 <entry name="INV_DESC_NAIL1">Tradicionalno oružje Halovnesta. Oštrica je zatupela od starosti i korišćenja.</entry>
 <entry name="MAIN_MENU_QUIT_GAME">Napusti Igru</entry>
-<entry name="INV_DESC_SPELL_QUAKE1">Udari o tlo koncetrisanom silom DUŠE. Ova sila može da uništi neprijatelje i polomi krhke strukture.&lt;br&gt;&lt;br&gt;Sila zahteva DUŠU kako bi bila iskorišćena. Udaraj neprijatelje da sakupiš DUŠU.</entry>
+<entry name="INV_DESC_SPELL_QUAKE1">Udari o tlo koncentrisanom silom DUŠE. Ova sila može da uništi neprijatelje i polomi krhke strukture.&lt;br&gt;&lt;br&gt;Sila zahteva DUŠU kako bi bila iskorišćena. Udaraj neprijatelje da sakupiš DUŠU.</entry>
 <entry name="SHOP_DESC_NOTCH_1">Želiš da koristiš puno šarmova, a? Pa naravno!&lt;br&gt;&lt;br&gt;Kupi ovo Šarm Ležište, i moći ćeš da nosiš više šarmova odjednom.</entry>
 <entry name="INV_DESC_SPELL_FOCUS">Fokusiraj prikupljenu DUŠU da popraviš svoju ljusku i izlečiš se od povreda.&lt;br&gt;&lt;br&gt;Udaraj neprijatelje da sakupiš DUŠU.</entry>
 <entry name="SHOP_DESC_NOTCH_2">Želiš da koristiš puno šarmova, a? Pa naravno!&lt;br&gt;&lt;br&gt;Kupi ovo Šarm Ležište, i moći ćeš da nosiš više šarmova odjednom.</entry>
@@ -379,7 +379,7 @@
 <entry name="LANGUAGE_CONFIRM">Da li si siguran?</entry>
 <entry name="CTRL_SELL">Prodaj</entry>
 <entry name="CHARM_DESC_25_G">Ojačava nosioca, povećavajući štetu koju nanosi neprijateljima svojom iglom.&lt;br&gt;&lt;br&gt;Ovaj šarm je nesalomiv.</entry>
-<entry name="SHOP_DESC_QUILL">Trebaće ti ako želiš da ažuriraš svoju mapu novim oblastima dok istražuješ.&lt;br&gt;&lt;br&gt;Neophodno za svakoga ko ozbijno shvata mapiranje!</entry>
+<entry name="SHOP_DESC_QUILL">Trebaće ti ako želiš da ažuriraš svoju mapu novim oblastima dok istražuješ.&lt;br&gt;&lt;br&gt;Neophodno za svakoga ko ozbiljno shvata mapiranje!</entry>
 <entry name="INV_NAME_SPELL_FIREBALL1">Osvetnički Duh</entry>
 <entry name="CHARM_DESC_40">Nose ga oni koji učestvuju u Ritualu Grimove Trupe.&lt;br&gt;&lt;br&gt;Nosilac mora da traga za Grimorođacima i sakuplja njihove plamene. Nesakupljeni plameni biće prikazani na nosiočevoj mapi.</entry>
 <entry name="INV_DESC_MAPQUILL">Mapa Halovnesta. Kada odmaraš na klupi ili negde drugde, možeš da iskoristiš pero i ažuriraš mapu novootkrivenim oblastima.</entry>

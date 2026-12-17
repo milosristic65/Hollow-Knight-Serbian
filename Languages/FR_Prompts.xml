@@ -31,9 +31,9 @@
 <entry name="BUTTON_DESC_TAP">Klikni</entry>
 <entry name="JINN_OFFER">Daj Đin Mućak?</entry>
 <entry name="GET_FIREBALL_1">da oslobodiš Duha.</entry>
-<entry name="GET_SUPERDASH_1">dok si na tlu ili se držiš za zid da koncetrišeš silu.</entry>
+<entry name="GET_SUPERDASH_1">dok si na tlu ili se držiš za zid da koncentrišeš silu.</entry>
 <entry name="GET_SUPERDASH_2">Pusti dugme da se lansiraš napred i proletiš kroz vazduh.</entry>
-<entry name="GET_DSLASH_1">da koncetrišeš energiju u iglu.</entry>
+<entry name="GET_DSLASH_1">da koncentrišeš energiju u iglu.</entry>
 <entry name="REST">ODMORI</entry>
 <entry name="GET_WALLJUMP_1">dok kliziš niz zid da bi skočio ponovo.</entry>
 <entry name="GET_CYCLONE_2">Pusti dugme dok držiš GORE ili DOLE da izvedeš Ciklonski Prorez.</entry>
@@ -86,7 +86,7 @@
 <entry name="TRIAL_BOARD_GOLD">Iskušenje Budale. Bori se za Geo... i slavu Budale.&lt;br&gt;Postavi oznaku i započni iskušenje?</entry>
 <entry name="BUTTON_DESC_WALLJUMP">Pritisni</entry>
 <entry name="PROMPT_DREAMNAIL">Sanjiva Igla</entry>
-<entry name="TOLLBOOTH_STAG">Naplatna mašina sa simbolom jelenka. Ubacio Geo? </entry>
+<entry name="TOLLBOOTH_STAG">Naplatna mašina sa simbolom jelenka. Ubaci Geo? </entry>
 <entry name="BUTTON_DESC_HOLD">Drži</entry>
 <entry name="COLLECTOR_MAP">Kolekcionareva Mapa</entry>
 <entry name="LOVE_DOOR_NOKEY">Zaključana, tapacirana vrata.</entry>
@@ -134,7 +134,7 @@
 <entry name="PROMPT_FIREBALL">Osvetnički Duh</entry>
 <entry name="GET_WALLJUMP_2">Skači sa zida na zid da dostigneš nova područja.</entry>
 <entry name="GET_DREAMGATE_1">Drži DOLE dok koristiš Sanjivu Iglu da postaviš Sanjokapiju.</entry>
-<entry name="GET_CYCLONE_1">da koncetrišeš energiju u iglu.</entry>
+<entry name="GET_CYCLONE_1">da koncentrišeš energiju u iglu.</entry>
 <entry name="GET_DREAMGATE_2">Drži GORE dok koristiš Sanjivu Iglu da otputuješ do Sanjokapije.</entry>
 <entry name="YES">Da</entry>
 <entry name="GET_DOUBLEJUMP_2">Koristi ova eterična krila da se vineš iznad neprijatelja i otkriješ nove puteve.</entry>
