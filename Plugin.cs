@@ -1,4 +1,6 @@
 ﻿using Modding;
+using System;
+using System.Collections;
 using TeamCherry.Localization;
 using TMProOld;
 using UnityEngine;
@@ -12,7 +14,7 @@ namespace HollowKnightSerbian
 
         public override string GetVersion()
         {
-            return "1.0.3";
+            return "1.0.4";
         }
 
         public override void Initialize()
@@ -80,27 +82,52 @@ namespace HollowKnightSerbian
 
     public class TranslationCredit : MonoBehaviour
     {
-        private bool created;
+        private const string MenuScene = "Menu_Title";
 
-        private void Update()
+        private void Awake()
         {
-            if (created) return;
-
-            UIManager ui = UnityEngine.Object.FindObjectOfType<UIManager>();
-            if (ui == null || ui.mainMenuScreen == null) return;
-
-            Transform parent = ui.mainMenuScreen.transform;
-            if (parent.Find("TranslationCredit") != null)
+            UnityEngine.SceneManagement.SceneManager.sceneLoaded += OnSceneLoaded;
+            if (UnityEngine.SceneManagement.SceneManager.GetActiveScene().name == MenuScene) 
             {
-                created = true;
-                return;
+                StartCoroutine(TryAddCredits());
             }
+        }
 
-            Text source = parent.GetComponentInChildren<Text>(true);
-            if (source == null) return;
+        private void OnDestroy()
+        {
+            UnityEngine.SceneManagement.SceneManager.sceneLoaded -= OnSceneLoaded;
+        }
 
-            CreateCredits(parent, source);
-            created = true;
+        private void OnSceneLoaded(UnityEngine.SceneManagement.Scene scene, UnityEngine.SceneManagement.LoadSceneMode mode)
+        {
+            if (scene.name == MenuScene)
+            {
+                StartCoroutine(TryAddCredits());
+            }
+        }
+
+        private IEnumerator TryAddCredits()
+        {
+            // Try once for every frame
+            // If you have 60 FPS this will keep trying for 1s
+            for (int i = 0; i < 60; i++)
+            {
+                UIManager ui = UnityEngine.Object.FindFirstObjectByType<UIManager>();
+                if (ui != null && ui.mainMenuScreen != null)
+                {
+                    Transform parent = ui.mainMenuScreen.transform;
+                    if (parent.Find("TranslationCredit") != null) yield break; // Already added
+
+                    Text source = parent.GetComponentInChildren<Text>(true);
+                    if (source != null)
+                    {
+                        CreateCredits(parent, source);
+                        yield break;
+                    }
+                }
+
+                yield return new WaitForEndOfFrame();
+            }
         }
 
         private void CreateCredits(Transform parent, Text source)
@@ -117,7 +144,7 @@ namespace HollowKnightSerbian
 
             text.text = "Prevod: Nikola Dulić\nObrada: Miloš Ristić";
             text.font = SerbianContent.ReplaceLegacyFont(source.font);
-            text.fontSize = 30;
+            text.fontSize = 24;
             text.color = Color.white;
             text.alignment = TextAnchor.LowerLeft;
             text.horizontalOverflow = HorizontalWrapMode.Overflow;
@@ -135,4 +162,5 @@ namespace HollowKnightSerbian
             rect.sizeDelta = new Vector2(400f, 80f);
         }
     }
+
 }
